@@ -1,0 +1,27 @@
+.image-wrapper {
+  height: 180px;
+  background-color: #f8f9fa;
+}
+
+.product-image {
+  max-height: 140px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.image-wrapper {
+  height: 200px;
+  background-color: #f8f9fa;
+  padding: 12px;
+}
+
+.product-image {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Biar judul konsisten tinggi */
+.card-body h6 {
+  min-height: 40px;
+}
